@@ -1,0 +1,18 @@
+# .gitignore — Lens Studio project for Stove Coach
+
+# Lens Studio editor state / cache (do NOT commit)
+Library/
+.build/
+*.log
+*.tmp
+.DS_Store
+
+# Do not commit secrets or local config
+.env
+local-*.json
+
+# OS
+Thumbs.db
+
+# Node (if any CLAD scaffolding)
+node_modules/
